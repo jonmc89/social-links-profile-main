@@ -120,4 +120,12 @@ main {
 .attribution a {
     color: var(--green);
     text-decoration: none;
+    transition:
+        background-color 0.2s ease-in-out,
+        color 0.2s ease-in-out;
+}
+
+.attribution a:focus-visible {
+    background-color: var(--green);
+    color: var(--grey-900);
 }
